@@ -163,19 +163,6 @@ curl -H "Authorization: Bearer YOUR_JWT_TOKEN" \
   http://localhost:5000/api/cases
 ```
 
-## Deployment
-
-### Frontend (Vercel)
-1. Push the frontend code to GitHub
-2. Connect your repository to Vercel
-3. Deploy with default settings
-
-### Backend (Render)
-1. Push the backend code to GitHub
-2. Connect your repository to Render
-3. Set environment variables in Render dashboard
-4. Deploy as a Node.js web service
-
 ## Contributing
 
 1. Fork the repository
